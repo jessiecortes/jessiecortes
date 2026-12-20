@@ -6,7 +6,7 @@ Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [F
 
 ## About
 
-I build and research reliable AI systems, with a focus on machine learning, predictive analytics and time-series forecasting, robotics, and autonomous decision-making. As founder of Goodness Technology and an undergraduate at the University of Toronto, I investigate how intelligent systems can use evidence to forecast outcomes, validate actions and operate within verifiable constraints.
+I build and research reliable AI systems, with a focus on machine learning, robotics and autonomous decision-making. As founder of Goodness Technology and an undergraduate at the University of Toronto, I investigate how intelligent systems can evaluate evidence, validate actions and operate within verifiable constraints.
 
 ## Selected work — Goodness Technology
 
@@ -19,28 +19,6 @@ I build and research reliable AI systems, with a focus on machine learning, pred
 | **Friends Z** | Human-centered product engineering, privacy-conscious local discovery and community coordination | [System case study](https://goodness-tech.com/case-studies/friends-zone/) · [Product & beta](https://friendszn.com/) |
 
 Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
-
-## Predictive analytics & forecasting
-
-I develop forecasting and market-intelligence tools that turn temporal signals into interpretable projections. This work spans consumer search interest, social discussion signals and hospitality analytics, with a focus on comparing forecasts against simple baselines rather than treating model outputs as certainty.
-
-| Project | Technical contribution | Repository |
-| --- | --- | --- |
-| **Google Trends NeuralProphet** | Product-interest forecasting with autoregressive lags and yearly seasonality; 4-, 8- and 13-week horizons, historical holdout MAE, last-observation baseline, CSV ingestion and a FastAPI dashboard. | [Source & demo](https://github.com/jessiecortes/google-trends-neuralprophet) |
-| **Reddit Market Forecasting** | Discussion-volume and keyword intelligence, DistilBERT sentiment scoring in optional live mode, evidence-linked topic analysis, and NeuralProphet search-interest forecasts with 8-, 13- and 26-week horizons. | [Source & demo](https://github.com/jessiecortes/reddit-market-forecasting) |
-| **Villa Sueño Analytics** | Earlier hospitality analytics prototype exploring NeuralProphet forecasting, exponential smoothing fallback, package performance and Streamlit dashboards. The current uploaded application source is incomplete. | [Project archive](https://github.com/jessiecortes/villa-forecasting-NeuralProphet) |
-
-### Recorded forecasting example
-
-The [bundled Google Trends example](https://github.com/jessiecortes/google-trends-neuralprophet/blob/main/data.json) contains weekly relative search-interest data for **Nike running shoes**, ending in December 2024. Its saved runs compare NeuralProphet's historical holdout against a flat forecast that repeats the last known score.
-
-| Forecast horizon | NeuralProphet MAE | Flat baseline MAE |
-| --- | ---: | ---: |
-| 4 weeks | 7.2 | 12.0 |
-| 8 weeks | 9.0 | 16.2 |
-| 13 weeks | 7.8 | 8.7 |
-
-MAE is measured in relative search-interest index points (lower is better); the figures are recorded results for a single historical example, not independently rerun benchmarks, sales forecasts, or evidence of general market-demand prediction. The Reddit synthetic demo validates signal aggregation over 64 fictional posts across two communities; it does not establish live sentiment or forecast accuracy.
 
 ## Applied AI coursework — University of Toronto (2024-2025)
 
