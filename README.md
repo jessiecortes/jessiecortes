@@ -57,7 +57,7 @@ Current research directions include autonomous scientific discovery, computation
 
 ## Research programmes
 
-- **Computational Philosophy** — computational epistemology, philosophy of science, political agency and philosophy of technology. The [research programme](https://github.com/jessiecortes/computational-philosophy) coordinates experiments and preserves negative findings (private repository; access required).
+- **Computational Philosophy** — computational epistemology, philosophy of science, political agency and philosophy of technology.
 - **Applied Machine Learning** — experimental algorithms, forecasting, model evaluation and reproducible benchmarks.
 - **Goodness Technology** — applied engineering for governed memory, runtime validation and autonomous systems.
 
