@@ -55,6 +55,14 @@ I draw on the **humanities, social sciences and natural sciences** — including
 
 Current research directions include autonomous scientific discovery, computational epistemology, paradigm change, and verifiable decision architectures. These are experimental research programmes, not claims of established algorithmic novelty or production readiness.
 
+## Research programmes
+
+- **Computational Philosophy** — computational epistemology, philosophy of science, political agency and philosophy of technology. The [research programme](https://github.com/jessiecortes/computational-philosophy) coordinates experiments and preserves negative findings (private repository; access required).
+- **Applied Machine Learning** — experimental algorithms, forecasting, model evaluation and reproducible benchmarks.
+- **Goodness Technology** — applied engineering for governed memory, runtime validation and autonomous systems.
+
+Human-Core Design is the unifying research philosophy: humans are the reference point, technology is the instrument, and evidence is the standard.
+
 ## Research direction
 
 **Validate before acting.**
